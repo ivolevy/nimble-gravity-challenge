@@ -23,6 +23,7 @@ body {
 
 #root {
   max-width: 95%;
+  /* Requirements: Occupy more screen width */
   margin: 0 auto;
   padding: 2rem;
 }
